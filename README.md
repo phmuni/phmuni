@@ -26,7 +26,7 @@ I'm a **developer** who loves understanding how things work beneath the surface,
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**keep**](https://github.com/phmuni/keep) | Modular 3D engine with a sparse-set ECS, an instanced OpenGL renderer with shadows, and a gravitational-lensing black hole demo | C++ · OpenGL · SDL3 · CMake |
+| [**keep**](https://github.com/phmuni/keep) | 3D game engine with a sparse-set ECS, Vulkan 1.3 clustered PBR renderer, built-in editor, Lua scripting, Jolt physics, animation, navigation, 3D audio and UI | C++ · Vulkan · Lua · SDL3 · CMake |
 | [**exposition**](https://github.com/phmuni/exposition) | 2D digital painting app with a soft brush, paint bucket and HSV color picker | C++20 · raylib |
 | [**rpgen**](https://github.com/phmuni/rpgen) | Terminal encounter manager for 5e tabletop RPGs: generation, initiative and HP tracking | Python · Textual · Open5e |
 | [**linear-solver**](https://github.com/phmuni/linear-solver) | Desktop LP solver with step-by-step explanations: graphical method, simplex and Big M | Python · PyQt5 |
